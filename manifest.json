@@ -1,0 +1,24 @@
+{
+  "short_name": "Ortalama",
+  "name": "Üniversite Ortalama Hesaplama",
+  "description": "Üniversite öğrencileri için modern, sade ve kullanımı kolay ders ve dönem ortalaması hesaplama uygulaması.",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=192&auto=format&fit=crop",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=512&auto=format&fit=crop",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#1e1b4b",
+  "theme_color": "#4338ca",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "categories": ["education", "utilities"]
+}
